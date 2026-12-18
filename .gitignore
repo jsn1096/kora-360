@@ -28,3 +28,6 @@ pnpm-debug.log*
 
 .vercel
 .env*
+
+# Copia local; en Vercel los planos se sirven desde R2.
+/public/comercial/planos/

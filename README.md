@@ -41,6 +41,12 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Planos comerciales
+
+El catálogo de Kora vive en `/comercial/`. Los archivos estáticos se generan en `public/comercial/` desde el proyecto `E:\PROYECTOS\kora-pdf-web`; las rutas del visor 360 no cambian.
+
+Para revisar esta sección en local, ejecuta `npm run build` y `npm run preview`, y abre `http://localhost:4321/comercial/`. La copia local de los planos (`public/comercial/planos/`) no se incluye en Git. Antes de publicar en Vercel, sube los planos a R2 y genera la exportación `--production` siguiendo el README de `kora-pdf-web`.
+
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
